@@ -35,7 +35,7 @@ This is only a placeholder example; it is **not** a Discord user token. Do not e
 
 The archive did not include the owner's name or contact links. Replace the placeholders below with your actual links:
 
-- **Discord:** [https://discord.gg/7vhJP4xpPZ]
+- **Discord:** [https://discord.gg/w6pKdC8Qc4]
 - **GitHub:** [https://github.com/dhacdhacaye]
 
 Do not publish an email address or contact link unless you want it to be public.
